@@ -15,3 +15,4 @@
 - [Контур Русла](https://github.com/COL-O/POTOK/blob/arena/3bbbb51d-potok/docs/ruslo-lab/README.md)
 - [Круглый стол](https://github.com/COL-O/POTOK/blob/arena/3bbbb51d-potok/docs/ROUND-TABLE.md)
 - [[Сфера-и-пробуждение]]
+- [[Новая-соратница]]
